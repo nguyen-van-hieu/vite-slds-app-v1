@@ -1,0 +1,75 @@
+.slds-scope {
+  font-family: 'Salesforce Sans', Arial, sans-serif;
+}
+
+/* Custom styles for better header appearance */
+.slds-global-header_container {
+  position: relative;
+  z-index: 9000;
+}
+
+.slds-global-header {
+  background: rgb(22, 50, 92);
+  color: white;
+  padding: 0 1rem;
+  min-height: 3rem;
+}
+
+.slds-global-header__logo span {
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.slds-context-bar {
+  background: transparent;
+}
+
+.slds-context-bar__primary {
+  background: transparent;
+}
+
+.slds-context-bar__item {
+  background: transparent;
+}
+
+.slds-context-bar__label-action {
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  display: block;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.slds-context-bar__label-action:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+}
+
+.slds-context-bar__label-action:focus {
+  outline: none;
+  box-shadow: 0 0 3px #1589ee;
+}
+
+/* Responsive header adjustments */
+@media (max-width: 768px) {
+  .slds-global-header {
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+  }
+  
+  .slds-global-header__item_right {
+    margin-top: 0.5rem;
+  }
+  
+  .slds-context-bar__primary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .slds-context-bar__label-action {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
